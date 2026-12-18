@@ -60,6 +60,7 @@ LLM_MAX_TOKENS = int(_env("LLM_MAX_TOKENS", "1024"))
 # --- Report title page (optional) ---------------------------------------------
 REPORT_AUTHOR = _env("REPORT_AUTHOR")
 REPORT_INSTITUTE = _env("REPORT_INSTITUTE")
+REPORT_INTERNSHIP = _env("REPORT_INTERNSHIP")
 
 # --- Retrieval ----------------------------------------------------------------
 EMBEDDING_MODEL = _env("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")

@@ -293,7 +293,8 @@ def build_report(exp: dict | None = None, out: Path | None = None) -> Path:
           P("Academic project report: GenAI Application Reliability Evaluation", "sub"), Spacer(1, 1.6 * cm),
           P(f"Experiment run: {meta['timestamp'].replace('T', ' ')}<br/>Result mode: <b>{label}</b><br/>"
             f"Report generated: {datetime.now():%Y-%m-%d %H:%M}", "sub"), Spacer(1, 1.2 * cm),
-          P("<br/>".join(_esc(x) for x in (config.REPORT_AUTHOR, config.REPORT_INSTITUTE) if x), "sub"), PageBreak()]
+          P("<br/>".join(_esc(x) for x in (config.REPORT_AUTHOR, config.REPORT_INSTITUTE,
+                                                  config.REPORT_INTERNSHIP) if x), "sub"), PageBreak()]
 
     # Abstract
     S += [P("Abstract", "h1"), P(

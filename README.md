@@ -50,7 +50,7 @@ Set these in `.env`, restart the app, then run the evaluation again. Results are
 
 Real rate limits are waited out and not counted as application failures. Live mode has not been run yet: the client code is tested only with stand-in providers.
 
-Set `REPORT_AUTHOR` and `REPORT_INSTITUTE` in `.env` to print them on the report's title page.
+Set `REPORT_AUTHOR`, `REPORT_INSTITUTE` and `REPORT_INTERNSHIP` in `.env` to print them on the report's title page.
 
 ## Structure
 
