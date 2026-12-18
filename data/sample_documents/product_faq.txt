@@ -1,0 +1,15 @@
+Atlas Monitor - Product FAQ (fictional sample document)
+
+What is Atlas Monitor? Atlas Monitor is Northstar Labs' infrastructure monitoring product. It tracks servers, containers and cloud services from a single dashboard.
+
+Pricing. The Starter plan costs $29 per month and includes up to 5 users. The Team plan costs $99 per month and includes up to 25 users. Enterprise pricing is custom and is agreed with the sales team.
+
+Free trial. Every new account gets a 14-day free trial of the Team plan. No credit card is required to start the trial.
+
+Data retention. Metrics are retained for 90 days on the Team plan and for 1 year on the Enterprise plan.
+
+Service level agreement. The Enterprise plan includes a 99.9% uptime SLA. The Starter and Team plans do not include an uptime SLA.
+
+Support. Enterprise customers receive a first response within 4 business hours. Team customers receive a first response within 1 business day. Starter customers are supported through the community forum.
+
+Supported platforms. The Atlas agent runs on Linux, Windows Server and macOS.

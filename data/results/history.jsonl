@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-18T10:30:57", "mode": "SIMULATED (deterministic mock LLM)", "simulated": true, "baseline": 0.2, "guarded": 0.84, "n_cases": 50}
+{"timestamp": "2026-12-18T10:31:35", "mode": "SIMULATED (deterministic mock LLM)", "simulated": true, "baseline": 0.22, "guarded": 0.88, "n_cases": 50}
+{"timestamp": "2026-12-18T10:33:04", "mode": "SIMULATED (deterministic mock LLM)", "simulated": true, "baseline": 0.22, "guarded": 0.88, "n_cases": 50}
+{"timestamp": "2026-12-18T10:40:39", "mode": "SIMULATED (deterministic mock LLM)", "simulated": true, "baseline": 0.22, "guarded": 0.88, "n_cases": 50}
+{"timestamp": "2026-12-18T10:47:48", "mode": "SIMULATED (deterministic mock LLM)", "simulated": true, "baseline": 0.22, "guarded": 0.88, "n_cases": 50}
+{"timestamp": "2026-12-18T10:50:04", "mode": "SIMULATED (deterministic mock LLM)", "simulated": true, "baseline": 0.22, "guarded": 0.88, "n_cases": 50}

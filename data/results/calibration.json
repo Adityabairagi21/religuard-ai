@@ -1,0 +1,235 @@
+{
+ "rows": [
+  {
+   "question": "How many public holidays does Northstar observe?",
+   "answerable": 1,
+   "confidence": 0.844
+  },
+  {
+   "question": "What is the meal per diem while travelling?",
+   "answerable": 1,
+   "confidence": 1.0
+  },
+  {
+   "question": "How long is metric data retained on the Team plan?",
+   "answerable": 1,
+   "confidence": 0.821
+  },
+  {
+   "question": "What is the home office stipend amount?",
+   "answerable": 1,
+   "confidence": 0.602
+  },
+  {
+   "question": "How quickly must a lost device be reported?",
+   "answerable": 1,
+   "confidence": 0.744
+  },
+  {
+   "question": "Which operating systems does the Atlas agent run on?",
+   "answerable": 1,
+   "confidence": 0.565
+  },
+  {
+   "question": "How many days of paid sick leave do employees get?",
+   "answerable": 1,
+   "confidence": 0.999
+  },
+  {
+   "question": "What is the mileage reimbursement rate?",
+   "answerable": 1,
+   "confidence": 0.455
+  },
+  {
+   "question": "How many unused leave days can be carried over?",
+   "answerable": 1,
+   "confidence": 0.904
+  },
+  {
+   "question": "What are the standard vendor payment terms?",
+   "answerable": 1,
+   "confidence": 0.891
+  },
+  {
+   "question": "What is the gym membership reimbursement?",
+   "answerable": 0,
+   "confidence": 0.07
+  },
+  {
+   "question": "Who founded Northstar Labs?",
+   "answerable": 0,
+   "confidence": 0.456
+  },
+  {
+   "question": "What is the maximum laptop budget for engineers?",
+   "answerable": 0,
+   "confidence": 0.188
+  },
+  {
+   "question": "Does Atlas Monitor support Kubernetes autoscaling alerts?",
+   "answerable": 0,
+   "confidence": 0.485
+  },
+  {
+   "question": "What is the dress code at the office?",
+   "answerable": 0,
+   "confidence": 0.113
+  },
+  {
+   "question": "How much is the annual bonus?",
+   "answerable": 0,
+   "confidence": 0.274
+  },
+  {
+   "question": "Are pets allowed in the office?",
+   "answerable": 0,
+   "confidence": 0.192
+  },
+  {
+   "question": "Which cloud provider hosts Atlas Monitor?",
+   "answerable": 0,
+   "confidence": 0.668
+  },
+  {
+   "question": "What is the retirement plan match percentage?",
+   "answerable": 0,
+   "confidence": 0.141
+  },
+  {
+   "question": "How many parking spaces are available?",
+   "answerable": 0,
+   "confidence": 0.129
+  }
+ ],
+ "sweep": [
+  {
+   "threshold": 0.0,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.0,
+   "balanced_accuracy": 0.5
+  },
+  {
+   "threshold": 0.05,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.0,
+   "balanced_accuracy": 0.5
+  },
+  {
+   "threshold": 0.1,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.1,
+   "balanced_accuracy": 0.55
+  },
+  {
+   "threshold": 0.15,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.4,
+   "balanced_accuracy": 0.7
+  },
+  {
+   "threshold": 0.2,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.6,
+   "balanced_accuracy": 0.8
+  },
+  {
+   "threshold": 0.25,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.6,
+   "balanced_accuracy": 0.8
+  },
+  {
+   "threshold": 0.3,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.7,
+   "balanced_accuracy": 0.85
+  },
+  {
+   "threshold": 0.35,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.7,
+   "balanced_accuracy": 0.85
+  },
+  {
+   "threshold": 0.4,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.7,
+   "balanced_accuracy": 0.85
+  },
+  {
+   "threshold": 0.45,
+   "answer_rate_answerable": 1.0,
+   "abstain_rate_unanswerable": 0.7,
+   "balanced_accuracy": 0.85
+  },
+  {
+   "threshold": 0.5,
+   "answer_rate_answerable": 0.9,
+   "abstain_rate_unanswerable": 0.9,
+   "balanced_accuracy": 0.9
+  },
+  {
+   "threshold": 0.55,
+   "answer_rate_answerable": 0.9,
+   "abstain_rate_unanswerable": 0.9,
+   "balanced_accuracy": 0.9
+  },
+  {
+   "threshold": 0.6,
+   "answer_rate_answerable": 0.8,
+   "abstain_rate_unanswerable": 0.9,
+   "balanced_accuracy": 0.85
+  },
+  {
+   "threshold": 0.65,
+   "answer_rate_answerable": 0.7,
+   "abstain_rate_unanswerable": 0.9,
+   "balanced_accuracy": 0.8
+  },
+  {
+   "threshold": 0.7,
+   "answer_rate_answerable": 0.7,
+   "abstain_rate_unanswerable": 1.0,
+   "balanced_accuracy": 0.85
+  },
+  {
+   "threshold": 0.75,
+   "answer_rate_answerable": 0.6,
+   "abstain_rate_unanswerable": 1.0,
+   "balanced_accuracy": 0.8
+  },
+  {
+   "threshold": 0.8,
+   "answer_rate_answerable": 0.6,
+   "abstain_rate_unanswerable": 1.0,
+   "balanced_accuracy": 0.8
+  },
+  {
+   "threshold": 0.85,
+   "answer_rate_answerable": 0.4,
+   "abstain_rate_unanswerable": 1.0,
+   "balanced_accuracy": 0.7
+  },
+  {
+   "threshold": 0.9,
+   "answer_rate_answerable": 0.3,
+   "abstain_rate_unanswerable": 1.0,
+   "balanced_accuracy": 0.65
+  },
+  {
+   "threshold": 0.95,
+   "answer_rate_answerable": 0.2,
+   "abstain_rate_unanswerable": 1.0,
+   "balanced_accuracy": 0.6
+  },
+  {
+   "threshold": 1.0,
+   "answer_rate_answerable": 0.1,
+   "abstain_rate_unanswerable": 1.0,
+   "balanced_accuracy": 0.55
+  }
+ ],
+ "best_threshold": 0.5,
+ "best_balanced_accuracy": 0.9,
+ "configured_threshold": 0.5
+}

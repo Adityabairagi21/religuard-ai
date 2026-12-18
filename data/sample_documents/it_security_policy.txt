@@ -1,0 +1,15 @@
+Northstar Labs - Information Security Policy (fictional sample document)
+
+Passwords. Passwords must be at least 14 characters long. Passwords are not rotated on a fixed schedule; a password must be changed immediately if a compromise is suspected.
+
+Multi-factor authentication. Multi-factor authentication (MFA) is required for every company system, including email, the VPN and PeoplePortal.
+
+Phishing. Suspected phishing emails must be reported to the security team using the Report Phish button within 30 minutes of receipt.
+
+Lost devices. A lost or stolen company device must be reported to the IT service desk within 2 hours.
+
+Public networks. The company VPN must be used whenever an employee connects from public Wi-Fi.
+
+Data classification. Northstar Labs uses four data classification levels: Public, Internal, Confidential and Restricted. Restricted data must never be stored on personal devices.
+
+Training. All employees must complete security awareness training every year. New employees must complete the training within 30 days of joining.

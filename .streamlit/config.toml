@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+primaryColor = "#ff7a1a"
+backgroundColor = "#0e0f11"
+secondaryBackgroundColor = "#16171b"
+textColor = "#ecebe8"
+
+[server]
+maxUploadSize = 20
+# torch confuses the source watcher; restart the app after editing code
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
